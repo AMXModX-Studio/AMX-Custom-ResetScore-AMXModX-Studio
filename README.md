@@ -21,10 +21,10 @@
 
 ## ***Check List***
 - [X] Load **referens**
-- [ ] Add `Kill` Event
+- [X] Add `Kill` Event
 - [ ] Change clcmd `resetscore`
-- [ ] Add `reset` function
-- [ ] Add `DHUD`
+- [X] Add `reset` function
+- [X] Add `DHUD`
 - [ ] Change `notification` in chat
 
 ## Change Log
