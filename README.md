@@ -23,8 +23,8 @@
 - [X] Load **referens**
 - [X] Add `Kill` Event
 - [X] Change clcmd `resetscore`
-- [ ] Add `reset` function
-- [ ] Add `DHUD`
+- [X] Add `reset` function
+- [X] Add `DHUD`
 - [X] Change `notification` in chat
 
 ## Change Log
