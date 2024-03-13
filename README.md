@@ -20,7 +20,12 @@
 Уведомление Ваш счёт успешно обнулен при вводе команды /rs достаточно только в чат
 
 ## ***Check List***
-- [ ] Load referens
+- [X] Load **referens**
+- [ ] Add `Kill` Event
+- [ ] Change clcmd `resetscore`
+- [ ] Add `reset` function
+- [ ] Add `DHUD`
+- [ ] Change `notification` in chat
 
 ## Change Log
 + **0.1 - Git Init**
