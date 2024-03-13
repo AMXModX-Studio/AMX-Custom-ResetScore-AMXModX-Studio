@@ -8,6 +8,8 @@
 public plugin_init() {
 	register_plugin(PLUGIN, VERSION, AUTHOR);
 
+	RegisterHookChain(RG_CBasePlayer_Killed, "@PlayerKilled_Post", true);
+	
 	new const cmds[][] = { "say /rs", "say_team /rs", "/rs", "rs" };
 	for(new i = 0; i < sizeof(cmds); i++) {
 		register_clcmd(cmds[i], "@ResetScore");
