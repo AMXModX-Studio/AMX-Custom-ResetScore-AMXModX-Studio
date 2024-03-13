@@ -21,11 +21,11 @@
 
 ## ***Check List***
 - [X] Load **referens**
-- [ ] Add `Kill` Event
-- [ ] Change clcmd `resetscore`
-- [ ] Add `reset` function
+- [X] Add `Kill` Event
+- [X] Change clcmd `resetscore`
+- [ ] ~~Add `reset` function~~
 - [ ] Add `DHUD`
-- [ ] Change `notification` in chat
+- [X] Change `notification` in chat
 
 ## Change Log
 + **0.1 - Git Init**
