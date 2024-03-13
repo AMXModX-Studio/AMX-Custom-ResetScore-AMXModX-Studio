@@ -16,10 +16,11 @@ public @PlayerKilled_Post(const this, pevAttacker, iGib) {
 		set_entvar(this, var_frags, 0.0);
 		set_member(this, m_iDeaths, 0);
 
-		message_begin(MSG_ONE_UNRELIABLE, 76, .player = this);
-		write_byte(this);
-		write_string("^1Счет обнулен");
-		message_end();
+		set_dhudmessage(.red = 200, .green = 100,.blue = 0, 
+		.x = -1.0, .y = 0.35, 
+		.effects = 0, .fxtime = 6.0, .holdtime = 12.0, 
+		.fadeintime = 0.1, .fadeouttime = 0.2);
+		show_dhudmessage(this, "Ваш счёт автоматически обнулен");
 	}
 }
 
