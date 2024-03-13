@@ -29,3 +29,11 @@
 
 ## Change Log
 + **0.1 - Git Init**
++ **0.2 - Load Ref & Add Check List**
++ **0.3 - Add Kill Event**
++ **0.3.1 - fix Hook**
++ **0.4 - Change clcmd resetscore**
++ **0.4.1 - Update Check List**
++ **0.5 - Add DHUD**
++ **0.5.1 - Add Effects for DHUD**
++ **1.0 - Release**
