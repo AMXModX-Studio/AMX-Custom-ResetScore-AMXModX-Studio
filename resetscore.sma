@@ -12,7 +12,7 @@ public plugin_init() {
 }
 
 public @PlayerKilled_Post(const this, pevAttacker, iGib) {
-	if(!get_member(this, m_iDeaths)) {
+	if(get_entvar(this, var_frags) <= 0) {
 		set_entvar(this, var_frags, 0.0);
 		set_member(this, m_iDeaths, 0);
 
@@ -20,7 +20,13 @@ public @PlayerKilled_Post(const this, pevAttacker, iGib) {
 		write_byte(this);
 		write_string("^1Счет обнулен");
 		message_end();
+
+		message_begin(MSG_ALL, 85);
+		write_byte(this);
+		write_short(0); write_short(0); write_short(0); write_short(0);
+		message_end();
 	}
+	return HC_CONTINUE;
 }
 
 public resetscore(id) {
