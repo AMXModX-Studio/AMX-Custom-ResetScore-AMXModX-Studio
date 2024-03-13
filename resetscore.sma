@@ -27,7 +27,7 @@ public @PlayerKilled_Post(const this, pevAttacker, iGib) {
 @TaskDHUD(id) {
 	set_dhudmessage(.red = 200, .green = 100,.blue = 0, 
 	.x = -1.0, .y = 0.35, 
-	.effects = 2, .fxtime = 1.0, .holdtime = 10.0, 
+	.effects = 2, .fxtime = 0.1, .holdtime = 10.0, 
 	.fadeintime = 0.1, .fadeouttime = 10.0);
 	show_dhudmessage(id, "Ваш счёт автоматически обнулен");
 }
